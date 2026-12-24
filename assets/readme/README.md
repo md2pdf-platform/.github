@@ -1,6 +1,6 @@
 # assets/readme/
 
-Visual assets for the organization profile `README.md`.
+Visual assets for the organization profile `profile/README.md`.
 
 ## Contents
 

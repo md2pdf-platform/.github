@@ -1,4 +1,4 @@
-![md2pdf-platform](assets/readme/hero.svg)
+![md2pdf-platform](../assets/readme/hero.svg)
 
 # md2pdf-platform
 
