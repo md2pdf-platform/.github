@@ -247,8 +247,8 @@
           dur="4.6s"
           repeatCount="indefinite"
           calcMode="linear"
-          keyPoints="0;1;1"
-          keyTimes="0.26;0.44;1"
+          keyPoints="0;0;1;1"
+          keyTimes="0;0.26;0.44;1"
           path="M328 100 L348 100 L348 84 L364 84"
         />
         <animate
@@ -264,8 +264,8 @@
           dur="4.6s"
           repeatCount="indefinite"
           calcMode="linear"
-          keyPoints="0;1;1"
-          keyTimes="0.5;0.68;1"
+          keyPoints="0;0;1;1"
+          keyTimes="0;0.5;0.68;1"
           path="M328 158 L348 158 L348 218 L364 218"
         />
         <animate
