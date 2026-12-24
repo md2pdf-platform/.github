@@ -1,0 +1,281 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1200"
+  height="380"
+  viewBox="0 0 1200 380"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">md2pdf-platform</title>
+  <desc id="desc">
+    md2pdf-platform — one Markdown dialect shared by md2pdf-web, md2pdf-core
+    and md2pdf-cli. A Markdown document flows through the shared core into the
+    web app and the offline CLI.
+  </desc>
+
+  <rect width="1200" height="380" rx="26" fill="#f6f4ee" />
+  <rect
+    x="12"
+    y="12"
+    width="1176"
+    height="356"
+    rx="18"
+    fill="none"
+    stroke="#1b1b1f"
+    stroke-opacity="0.14"
+    stroke-width="2"
+  />
+
+  <g id="title-block" transform="translate(64 0)">
+    <text
+      x="2"
+      y="80"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="18"
+      letter-spacing="4"
+      fill="#6a6fdc"
+    >OPEN MARKDOWN PLATFORM</text>
+    <text
+      x="0"
+      y="164"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="60"
+      font-weight="800"
+      letter-spacing="-2"
+      fill="#1b1b1f"
+    >md2pdf-platform</text>
+    <rect x="3" y="182" width="60" height="5" rx="2.5" fill="#d1242f" />
+    <rect x="67" y="182" width="60" height="5" rx="2.5" fill="#6a6fdc" />
+    <rect x="131" y="182" width="60" height="5" rx="2.5" fill="#3fb950" />
+    <text
+      x="2"
+      y="224"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="24"
+      fill="#4a4f57"
+    >One Markdown dialect, rendered identically</text>
+    <text
+      x="2"
+      y="256"
+      font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+      font-size="24"
+      fill="#4a4f57"
+    >in the browser and on the terminal.</text>
+    <text
+      x="2"
+      y="322"
+      font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+      font-size="17"
+      fill="#6e747d"
+    >MD2PDF-WEB · MD2PDF-CORE · MD2PDF-CLI</text>
+  </g>
+
+  <g id="diagram" transform="translate(650 60)">
+    <!-- source document card -->
+    <g id="source-card">
+      <rect
+        x="0"
+        y="96"
+        width="92"
+        height="64"
+        rx="10"
+        fill="#ffffff"
+        stroke="#d8d4ca"
+        stroke-width="1.5"
+      />
+      <text
+        x="12"
+        y="114"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="12"
+        fill="#57606a"
+      >doc.md</text>
+      <rect x="12" y="128" width="56" height="4" rx="2" fill="#1b1b1f" opacity="0.16" />
+      <rect x="12" y="140" width="44" height="4" rx="2" fill="#1b1b1f" opacity="0.16" />
+      <rect x="12" y="152" width="48" height="4" rx="2" fill="#1b1b1f" opacity="0.16" />
+      <rect x="64" y="144" width="7" height="12" fill="#6a6fdc">
+        <animate
+          attributeName="opacity"
+          values="1;0"
+          dur="1s"
+          repeatCount="indefinite"
+          calcMode="discrete"
+        />
+      </rect>
+    </g>
+
+    <!-- shared core card -->
+    <g id="core-card">
+      <rect
+        x="148"
+        y="34"
+        width="180"
+        height="188"
+        rx="14"
+        fill="#1b1b1f"
+      />
+      <text
+        x="166"
+        y="66"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="15"
+        font-weight="600"
+        fill="#f6f3ec"
+      >md2pdf-core</text>
+      <line x1="166" y1="80" x2="310" y2="80" stroke="#3a3d44" />
+      <rect x="164" y="96" width="148" height="30" rx="8" fill="#2d323c" stroke="#3d434e" />
+      <text
+        x="178"
+        y="115"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13"
+        fill="#c9cede"
+      >remark / rehype</text>
+      <rect x="164" y="132" width="148" height="30" rx="8" fill="#2d323c" stroke="#3d434e" />
+      <text
+        x="178"
+        y="151"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13"
+        fill="#c9cede"
+      >KaTeX</text>
+      <rect x="164" y="168" width="148" height="30" rx="8" fill="#2d323c" stroke="#3d434e" />
+      <text
+        x="178"
+        y="187"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="13"
+        fill="#c9cede"
+      >Mermaid</text>
+    </g>
+
+    <!-- web consumer card -->
+    <g id="web-card">
+      <rect
+        x="368"
+        y="34"
+        width="132"
+        height="100"
+        rx="12"
+        fill="#ffffff"
+        stroke="#d8d4ca"
+        stroke-width="1.5"
+      />
+      <circle cx="384" cy="50" r="3" fill="#d1242f" />
+      <circle cx="396" cy="50" r="3" fill="#a9aeb6" />
+      <circle cx="408" cy="50" r="3" fill="#d8d4ca" />
+      <text
+        x="384"
+        y="78"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="14"
+        font-weight="600"
+        fill="#1b1b1f"
+      >md2pdf-web</text>
+      <rect x="384" y="94" width="96" height="4" rx="2" fill="#1b1b1f" opacity="0.16" />
+      <rect x="384" y="106" width="74" height="4" rx="2" fill="#1b1b1f" opacity="0.16" />
+      <rect x="384" y="118" width="88" height="4" rx="2" fill="#1b1b1f" opacity="0.16" />
+    </g>
+
+    <!-- cli consumer card -->
+    <g id="cli-card">
+      <rect
+        x="368"
+        y="168"
+        width="132"
+        height="100"
+        rx="12"
+        fill="#ffffff"
+        stroke="#d8d4ca"
+        stroke-width="1.5"
+      />
+      <circle cx="382" cy="196" r="3.5" fill="#3fb950" />
+      <text
+        x="392"
+        y="201"
+        font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="14"
+        font-weight="600"
+        fill="#1b1b1f"
+      >md2pdf-cli</text>
+      <text
+        x="384"
+        y="222"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="11"
+      ><tspan fill="#3fb950">$</tspan><tspan fill="#1b1b1f"> md2pdf doc.md</tspan></text>
+      <text
+        x="384"
+        y="240"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="11"
+        fill="#6e747d"
+      >wrote doc.pdf</text>
+    </g>
+
+    <!-- connectors -->
+    <g id="connectors" fill="none" stroke="#8a8f98" stroke-width="2">
+      <path d="M92 128 L148 128" />
+      <path d="M139 123 L149 128 L139 133 Z" fill="#8a8f98" stroke="none" />
+      <path d="M328 100 L348 100 L348 84 L364 84" />
+      <path d="M358 79 L368 84 L358 89 Z" fill="#8a8f98" stroke="none" />
+      <path d="M328 158 L348 158 L348 218 L364 218" />
+      <path d="M358 213 L368 218 L358 223 Z" fill="#8a8f98" stroke="none" />
+    </g>
+
+    <!-- traveling document pulse: source -> core -> web -> cli -->
+    <g id="flow">
+      <circle r="4" fill="#6a6fdc">
+        <animateMotion
+          dur="4.6s"
+          repeatCount="indefinite"
+          calcMode="linear"
+          keyPoints="0;1;1"
+          keyTimes="0;0.2;1"
+          path="M92 128 L148 128"
+        />
+        <animate
+          attributeName="opacity"
+          values="0;1;1;0;0"
+          keyTimes="0;0.04;0.18;0.22;1"
+          dur="4.6s"
+          repeatCount="indefinite"
+        />
+      </circle>
+      <circle r="4" fill="#6a6fdc">
+        <animateMotion
+          dur="4.6s"
+          repeatCount="indefinite"
+          calcMode="linear"
+          keyPoints="0;1;1"
+          keyTimes="0.26;0.44;1"
+          path="M328 100 L348 100 L348 84 L364 84"
+        />
+        <animate
+          attributeName="opacity"
+          values="0;1;1;0;0"
+          keyTimes="0;0.28;0.42;0.46;1"
+          dur="4.6s"
+          repeatCount="indefinite"
+        />
+      </circle>
+      <circle r="4" fill="#6a6fdc">
+        <animateMotion
+          dur="4.6s"
+          repeatCount="indefinite"
+          calcMode="linear"
+          keyPoints="0;1;1"
+          keyTimes="0.5;0.68;1"
+          path="M328 158 L348 158 L348 218 L364 218"
+        />
+        <animate
+          attributeName="opacity"
+          values="0;1;1;0;0"
+          keyTimes="0;0.52;0.66;0.7;1"
+          dur="4.6s"
+          repeatCount="indefinite"
+        />
+      </circle>
+    </g>
+  </g>
+</svg>
